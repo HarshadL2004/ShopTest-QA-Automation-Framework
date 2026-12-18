@@ -3,7 +3,25 @@
 > A maintainable Python test suite for validating the Practice Software Testing
 > Toolshop through its public REST API and browser-based customer journeys.
 
-**Python 3.11+** · **pytest** · **Selenium + Chrome** · **Requests** · **Allure**
+<h3 align="center">
+  🐍 Python 3.11+
+  &nbsp;•&nbsp;
+  🧪 Pytest
+  &nbsp;•&nbsp;
+  🌐 Selenium + Chrome
+  &nbsp;•&nbsp;
+  ⚡ Requests
+  &nbsp;•&nbsp;
+  📊 Allure
+</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-Automation-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chrome-Browser-Automation?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Requests-HTTP-2CA5E0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Allure-Reports-FF6A00?style=for-the-badge" />
+</p>
 
 This repository is an automation framework, not the ShopTest website itself.
 It exercises the public demo at [practicesoftwaretesting.com](https://practicesoftwaretesting.com)
@@ -149,17 +167,3 @@ pytest.ini              Test paths, markers, and pytest defaults
 requirements.txt        Pinned Python dependencies
 ```
 
-## Project notes
-
-- [Requirements and test scope](docs/requirements.md)
-- [Implemented test cases](docs/test_cases.md)
-- [Initial project analysis](docs/initial_project_analysis.md)
-- [Modification and validation report](docs/modification_report.md)
-- [MIT license](LICENSE)
-
-## Maintainer
-
-**Harshad Lohakare** · [GitHub](https://github.com/HarshadL2004) ·
-[LinkedIn](https://www.linkedin.com/in/harshad-lohakare-688530259/)
-
-The existing MIT license and its original copyright notice are retained.
