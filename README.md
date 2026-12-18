@@ -3,17 +3,6 @@
 > A maintainable Python test suite for validating the Practice Software Testing
 > Toolshop through its public REST API and browser-based customer journeys.
 
-<h3 align="center">
-  🐍 Python 3.11+
-  &nbsp;•&nbsp;
-  🧪 Pytest
-  &nbsp;•&nbsp;
-  🌐 Selenium + Chrome
-  &nbsp;•&nbsp;
-  ⚡ Requests
-  &nbsp;•&nbsp;
-  📊 Allure
-</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
